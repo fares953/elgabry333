@@ -5,7 +5,8 @@
   "display": "standalone",
   "dir": "rtl",
   "lang": "ar",
-  "background_color": "#01f3e5f",
+  "background_color": "#21365f",
+  "theme_color": "#21365f",
   "icons": [
     {
       "src": "aljabri-logo-modern-192.png",
